@@ -6,6 +6,10 @@
 
 **GDP is an output measure, not a welfare measure:** it records the repair and medical spending that crashes generate, not the deaths, pain, lost productivity, and congestion they avoid. So a safety improvement can look like a drag on GDP (fewer repair bills), while costlier repairs look like growth. That is not a bug in GDP's construction; it is **GDP's structural blindness to net welfare**. Crash headlines and macro reports also mix different groups, severities, and time windows into one number.
 
+![Summary: same-driver Tesla crashes fell 19% while repairable EV claims rose (non-Tesla BEVs +31%), Q3 2026 GDP was revised up to 4.3%, and $1.03T of NHTSA's $1.37T crash cost sits outside GDP.](charts/05_excerpt_summary_card.png)
+
+*Summary: same-driver Tesla crashes fell 19% while repairable EV claims rose (non-Tesla BEVs +31%), Q3 2026 GDP was revised up to 4.3%, and $1.03T of NHTSA's $1.37T crash cost sits outside GDP.*
+
 ## 1. GDP counts the bills, not the harm
 
 When a crash happens, body shops and hospitals book revenue—so GDP counts that spending as output. The real damage mostly stays off the ledger.

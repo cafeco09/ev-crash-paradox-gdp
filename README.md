@@ -2,6 +2,10 @@
 
 Analysis and structured source datasets examining the EV crash paradox: fewer crashes and costlier repairs pull in opposite directions, while the welfare at stake sits outside GDP's scope. Headline EV safety claims ("42% fewer crashes"), collision repair costs, and US GDP estimates appear to contradict each other because GDP is an output measure, not a welfare measure. The 4× gap between $340B direct economic cost and $1.37T societal cost is a welfare-accounting gap, not a GDP accounting error.
 
+![Summary: same-driver Tesla crashes fell 19% while repairable EV claims rose (non-Tesla BEVs +31%), Q3 2026 GDP was revised up to 4.3%, and $1.03T of NHTSA's $1.37T crash cost sits outside GDP.](charts/05_excerpt_summary_card.png)
+
+*Summary: same-driver Tesla crashes fell 19% while repairable EV claims rose (non-Tesla BEVs +31%), Q3 2026 GDP was revised up to 4.3%, and $1.03T of NHTSA's $1.37T crash cost sits outside GDP.*
+
 ## Headline Numbers
 
 | Metric | Value | Source |
