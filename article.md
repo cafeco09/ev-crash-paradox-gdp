@@ -39,7 +39,7 @@ Total repair spending equals **how many crashes happen × what each crash costs*
 
 In Mitchell's Q3 2026 data ([The EV Report](https://theevreport.com/mitchell-ev-collision-claims-q3-2026)), repairable BEV claims averaged **$5,810 vs. $4,771** for gas cars—a **$1,039 gap** (+21.8%), up from Q2's $729 low ($5,684 vs. $4,955), driven partly by heavier OEM parts use (**85% vs. 61%** in Q2).
 
-**Frequency × severity:** **0.81 × 1.218 ≈ 0.99**, or about **−1%** in net repair spending per mile (exact: **0.81 × ($5,810 ÷ $4,771) = 0.9864**). Across Tesla's 95% confidence interval, **0.75–0.87 × 1.218 ≈ 0.91–1.06** (**−9% to +6%**). Net repair spending per mile therefore looks roughly flat. The paradox is *not* that EVs definitely cost more overall; it is that frequency and severity move in opposite directions, and GDP can't net them against avoided harm.
+**Frequency × severity:** **0.81 × 1.218 ≈ 0.99**, or about **−1%** in net repair spending per mile (exact: **0.81 × ($5,810 ÷ $4,771) = 0.9864**). Multiplying the Tesla frequency 95% CI (**0.75–0.87**) by the all-BEV severity ratio (**1.218**) gives **0.91–1.06** (**−9% to +6%**). Net repair spending per mile therefore looks roughly flat. The paradox is *not* that EVs definitely cost more overall; it is that frequency and severity move in opposite directions, and GDP can't net them against avoided harm.
 
 *Caveat—cohort mismatch:* **0.81** is the *Tesla-only* paired frequency (CMT.AI), while **1.218** (**$5,810 ÷ $4,771**) is *all-BEV* repairable-claim severity (Mitchell), which excludes totaled vehicles. Treat the product as an illustrative check, not a matched-cohort estimate.
 
