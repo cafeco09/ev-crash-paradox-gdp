@@ -1,6 +1,6 @@
-# Why GDP Misses the Real Cost of the EV Crash Paradox
+# Why GDP Can't See the EV Crash Paradox
 
-Analysis and structured source datasets examining why headline EV safety claims ("42% fewer crashes"), collision repair costs, and US GDP estimates appear to contradict each other—and why measured GDP systematically underestimates the real economic and human cost of motor vehicle crashes.
+Analysis and structured source datasets examining the EV crash paradox: fewer crashes and costlier repairs pull in opposite directions, while the welfare at stake sits outside GDP's scope. Headline EV safety claims ("42% fewer crashes"), collision repair costs, and US GDP estimates appear to contradict each other because GDP is an output measure, not a welfare measure. The 4× gap between $340B direct economic cost and $1.37T societal cost is a welfare-accounting gap, not a GDP accounting error.
 
 ## Headline Numbers
 
@@ -8,7 +8,7 @@ Analysis and structured source datasets examining why headline EV safety claims 
 | --- | --- | --- |
 | Annual US societal crash harm (incl. quality of life) | **$1.37T** (~$1.4T) | NHTSA 2019 (Revised) |
 | Annual US economic crash cost | **$340B** (1.6% of 2019 GDP) | NHTSA 2019 (Revised) |
-| Implied non-market quality-of-life harm invisible to GDP | **~$1.03T** | Derived ($1.37T − $340B) |
+| Implied non-market quality-of-life harm outside GDP's scope | **~$1.03T** | Derived ($1.37T − $340B) |
 | Discounted lifetime cost per fatality (economic vs. societal) | **$1.6M vs. $11.3M** (7×) | NHTSA 2019 (Revised) |
 | Paired same-driver Tesla crash rate vs. gas | **4.84 vs. 5.99** per M mi (−19%) | CMT.AI (Dec 2026) |
 | US repairable collision claim severity gap (Q3 2026) | **$5,810 BEV vs. $4,771 ICE** (+$1,039) | Mitchell (Dec 2026) |
@@ -28,4 +28,7 @@ Analysis and structured source datasets examining why headline EV safety claims 
 1. **NHTSA base year:** Official comprehensive crash-cost figures are from the 2019 Revised report (published Feb 2023), reflecting 36,500 fatalities, 4.5M nonfatal injuries, and 23M damaged vehicles.
 2. **CMT.AI telematics limits:** Excludes the riskiest 5% of drivers; crashes are inferred by CMT's detection model rather than police or insurer claims; no peer review; driver-assist usage on trips is unobserved; EV+gas pair count inside the 78,108 multi-vehicle driver pool is undisclosed.
 3. **Mitchell total-loss truncation:** Repairable claim averages exclude totaled vehicles. When pricier EV wrecks cross the total-loss threshold, they leave the repairable average and shift into replacement-vehicle spending.
-4. **Macro timing & smoothing:** Q3 GDP covers July–September 2026, while CPI/PCE/payrolls reflect November 2026. BEA measures P&C insurance output using historically smoothed "normal" losses rather than live claim payouts.
+4. **Tesla-only paired result:** The same-driver crash reduction (4.84 vs. 5.99 per M mi, −19%, 95% CI −25% to −13%) is Tesla-specific, not all-EV; the premium gas control (−23%, 95% CI −43% to +4%) is not statistically significant.
+5. **Frequency × severity is illustrative:** 0.81 × 1.218 ≈ 0.99 (−1% per mile; exact 0.9864), with Tesla's 95% CI spanning 0.91–1.06 (−9% to +6%). It pairs Tesla-only paired frequency (CMT.AI) with all-BEV repairable-claim severity (Mitchell), so it is not a matched-cohort estimate.
+6. **BEV share and insurance CPI:** BEVs were 3.29% of Q3 2026 repairable claims, part of why national aggregates can't isolate the paradox. The +0.8% MoM auto-insurance CPI jump is consistent with, not proof of, EV-driven repair pressure.
+7. **Macro timing & smoothing:** Q3 GDP covers July–September 2026, while CPI/PCE/payrolls reflect November 2026. BEA measures P&C insurance output using historically smoothed "normal" losses rather than live claim payouts.
