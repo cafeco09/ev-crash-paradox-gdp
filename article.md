@@ -10,7 +10,7 @@
 
 When a crash happens, body shops and hospitals book revenue—so GDP counts that spending as output. The real damage mostly stays off the ledger.
 
-In NHTSA's [2019 revised report](https://rosap.ntl.bts.gov/view/dot/78698) ([press release](https://www.nhtsa.gov/press-releases/traffic-crashes-cost-america-billions-2019)), US crashes (36,500 deaths, 4.5M injuries, 23M damaged vehicles) caused **$340 billion** in direct economic costs (1.6% of 2019 real GDP):
+In NHTSA's [revised 2019 crash-cost report (Feb 2023)](https://rosap.ntl.bts.gov/view/dot/78698) ([press release](https://www.nhtsa.gov/press-releases/traffic-crashes-cost-america-billions-2019)), US crashes (36,500 deaths, 4.5M injuries, 23M damaged vehicles) caused **$340 billion** in direct economic costs (1.6% of 2019 real GDP):
 
 - **$115B** property damage
 - **$106B** lost market and household work
@@ -18,11 +18,11 @@ In NHTSA's [2019 revised report](https://rosap.ntl.bts.gov/view/dot/78698) ([pre
 - **$36B** congestion, fuel, and emissions
 - **$31B** medical expenses
 
-Include lost life, pain, and disability, and the annual burden jumps to **$1.37 trillion** (nearly $1.4T)—roughly **4× higher**, leaving about **$1.03 trillion** in lost quality of life outside what GDP records. Per death, the gap is **$1.6M economic vs. $11.3M societal** (a 7× divide).
+Include lost life, pain, and disability, and the annual burden jumps to **$1.37 trillion** (nearly $1.4T)—roughly **4× higher**, leaving about **$1.03 trillion** (**~75% of $1.37T**, borne by victims and families) outside what GDP records. Per death, the gap is **$1.6M economic vs. $11.3M societal** (a 7× divide).
 
 That **4× gap between $340B direct economic cost and $1.37T societal cost is a welfare-accounting gap, not a GDP accounting error.** GDP does what it was built to do—measure output—but it cannot represent net welfare.
 
-About **three-quarters** of crash costs hit people who weren't even in the wreck—through premiums, traffic delays, and **$30B in taxes** ($230 per household). Fewer crashes save enormous real value, yet headline GDP can look flat or slightly smaller.
+Separately, **roughly three-quarters of the $340B direct economic cost** hits people who weren't even in the wreck—through premiums, traffic delays, and **$30B in taxes** ($230 per household). That bystander share is distinct from the ~75% quality-of-life share of the $1.37T total. Fewer crashes save enormous real value, yet headline GDP can look flat or slightly smaller.
 
 ## 2. Same driver vs. different drivers
 
@@ -35,7 +35,7 @@ Comparing EV drivers with gas drivers mixes two different pools of people (*comp
 
 ## 3. Fewer crashes collide with pricier repairs
 
-Total repair spending equals **how many crashes happen × what each crash costs**—and EVs pull those two numbers in opposite directions. Americans spent **$414.3B** on parts, accessories, and repairs in 2025 (**2.0%** of consumer spending).
+Total repair spending equals **how many crashes happen × what each crash costs**—and EVs pull those two numbers in opposite directions. Americans spent **$414.3B** on motor vehicle parts, accessories, and repair services in 2025 (**2.0%** of total US consumer spending: **$283.8B** services, +8.7% YoY, and **$130.5B** parts; BEA Personal Consumption Expenditures via FRED, compiled by [EngiMarket](https://www.engimarket.com/blog/auto-aftermarket-statistics/)).
 
 In Mitchell's Q3 2026 data ([The EV Report](https://theevreport.com/mitchell-ev-collision-claims-q3-2026)), repairable BEV claims averaged **$5,810 vs. $4,771** for gas cars—a **$1,039 gap** (+21.8%), up from Q2's $729 low ($5,684 vs. $4,955), driven partly by heavier OEM parts use (**85% vs. 61%** in Q2).
 
@@ -54,6 +54,6 @@ Even when crash patterns change quickly, national statistics smooth them over ti
 
 ## The takeaway
 
-**The EV crash paradox is that fewer crashes and costlier repairs pull in opposite directions, and GDP can't net either one against avoided harm.** The 42% headline overstates the safety gain by comparing different drivers; the 4× gap between $340B economic cost and $1.37T societal cost is a welfare-accounting gap, not a GDP error.
+**The EV crash paradox is that fewer crashes and costlier repairs pull in opposite directions, and GDP can't net either one against avoided harm.** The 42% headline overstates the safety gain by comparing different drivers; the $1.03T gap above $340B in direct economic costs reflects welfare that an output ledger simply excludes.
 
-If EVs genuinely prevent crashes, the real payoff is **over $1 trillion** in avoided human and productivity loss—value GDP, an output measure, was never built to measure.
+If EVs genuinely prevent crashes, the real payoff is **over $1 trillion** in avoided human and productivity loss—value GDP was never designed to record.
