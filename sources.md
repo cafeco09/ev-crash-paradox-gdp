@@ -19,6 +19,14 @@
    - NIPA Methodologies (Nov 2024 PDF): https://apps.bea.gov/scb/issues/2024/11-november/pdf/1124-nipa-methodologies.pdf
 5. **U.S. Bureau of Labor Statistics (BLS) & Aftermarket Spending**
    - Motor Vehicle Repair & Auto Insurance CPI, Nov 2026 (Autobody News, Dec 14, 2026): https://www.autobodynews.com/news/motor-vehicle-repair-prices-up-4-4-over-the-year-as-auto-insurance-index-rises-0-8-in-november
+   - Auto insurance CPI +0.8% in Nov 2026, third monthly gain (MotorQuant): https://motorquant.com/news/car-insurance-cpi-rises-0-8-percent-november-2026-third-monthly-gain/
+   - Auto insurance CPI 12-month change through Sep 2026 (CEPR): https://cepr.net/publications/did-your-car-insurance-bill-fall-5-percent-last-year-the-cpi-says-it-did/
    - 2025 US Auto Aftermarket PCE summary (EngiMarket): https://www.engimarket.com/blog/auto-aftermarket-statistics/
 6. **CMS — Medicare Improvement Fund $90 Rebate FAQ (Oct 2026)**
    - https://www.cms.gov/newsroom/fact-sheets/medicare-improvement-fund-premium-rebate-frequently-asked-questions
+7. **U.S. Bureau of Transportation Statistics (BTS): Transportation Consumer Price Index, November 2026 (Dec 10, 2026)**
+   - https://www.bts.gov/newsroom/transportation-consumer-price-index-november-2026
+   - Motor vehicle insurance listed among the top three items dampening transportation's contribution to inflation in November 2026 (-3.3%).
+8. **Federal Reserve Bank of Cleveland: CPI versus PCE Price Index infographic (Dec 5, 2024)**
+   - https://www.clevelandfed.org/collections/infographics/2024/infogr-20241205-cpi-versus-pce-price-index
+   - Since 2000, annual CPI inflation has on average been 0.39 percentage points higher than PCE inflation.

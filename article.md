@@ -2,7 +2,7 @@
 
 *The EV crash paradox: fewer crashes and costlier repairs pull in opposite directions, and GDP—an output measure, not a welfare measure—can't net either one against avoided harm.*
 
-**The EV crash paradox** is that fewer crashes and costlier repairs pull in opposite directions, while welfare sits outside GDP's scope. A recent telematics headline claimed even aggressive drivers crash up to **42% less** in EVs. Yet EV repairs run **$1,039 higher** per repairable claim, and auto insurance posted its sharpest monthly jump since early 2025 (**+0.8%** in November 2026)—a rise that is *consistent with, not proof of*, EV-driven repair pressure.
+**The EV crash paradox** is that fewer crashes and costlier repairs pull in opposite directions, while welfare sits outside GDP's scope. A recent telematics headline claimed even aggressive drivers crash up to **42% less** in EVs. Yet EV repairs run **$1,039 higher** per repairable claim, and auto insurance posted its sharpest monthly jump since early 2025 (**+0.8%** in November 2026) after sitting down YoY through September (**5.0%** below a year earlier). That monthly rise is *consistent with, not proof of*, EV-driven repair pressure.
 
 **GDP is an output measure, not a welfare measure:** it records the repair and medical spending that crashes generate, not the deaths, pain, lost productivity, and congestion they avoid. So a safety improvement can look like a drag on GDP (fewer repair bills), while costlier repairs look like growth. That is not a bug in GDP's construction; it is **GDP's structural blindness to net welfare**. Crash headlines and macro reports also mix different groups, severities, and time windows into one number.
 
@@ -49,8 +49,19 @@ Even that figure cuts off the tail: Mitchell tracks *repairable* cars only, so w
 
 Even when crash patterns change quickly, national statistics smooth them over time and spread them across different price baskets:
 
-- **Smoothed insurance accounting:** instead of live crash payouts, [BEA computes insurance GDP](https://www.bea.gov/help/faq/199) using premiums plus reserve investment income minus historically smoothed "normal" losses. That is why consumers feel auto insurance CPI jumping (**+0.8%** in Nov 2026, the biggest monthly rise since Jan 2025; repairs **+6.5% YoY**, [Autobody News](https://www.autobodynews.com/news/motor-vehicle-repair-prices-up-4-4-over-the-year-as-auto-insurance-index-rises-0-8-in-november)) before GDP reflects it. That **+0.8%** jump is *consistent with, not proof of*, EV-driven repair pressure; nothing here shows it was caused by EVs.
-- **Different baskets and calendars:** core PCE (**+3.4% YoY**) is running above core CPI (**+2.9% YoY**, [BEA](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026))—reversing the 2000–2024 norm—because they weight gas and healthcare differently. Pairing Q3 GDP (**4.3%** annualized, revised up from 3.4%, [BEA](https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd)) with November payrolls (−6,000, Sep–Oct revised down 78,000) or October income (lifted by a one-time **$90 Medicare rebate** to 20M+ enrollees, [CMS](https://www.cms.gov/newsroom/fact-sheets/medicare-improvement-fund-premium-rebate-frequently-asked-questions)) mixes different windows.
+- **Vehicle maintenance and repair (CPI):** +6.5% YoY
+- **Motor vehicle repair (CPI):** +4.4% YoY (separate from insurance below)
+- **Motor vehicle insurance (CPI):** +0.8% MoM, seasonally adjusted (largest monthly jump since January 2025's +1.8%; consistent with, not proof of, EV repair pressure). Zoom out, though: BLS did not publish a 12-month rate for insurance in November's summary, the index stood 5.0% below a year earlier through September 2026, and [BTS's November Transportation CPI](https://www.bts.gov/newsroom/transportation-consumer-price-index-november-2026) shows it still dampened transportation's contribution to annual inflation (-3.3%).
+- **Headline PCE (BEA):** +3.8% YoY (the Fed's formal 2.0% long-run target applies to headline PCE)
+- **Headline CPI (BLS):** +3.7% YoY
+- **Core PCE (BEA):** +3.4% YoY (excludes food and energy)
+- **Core CPI (BLS):** +2.9% YoY (0.5 pp below core PCE)
+
+Two accounting twists keep those numbers out of sync with what drivers actually see:
+
+**Smoothed insurance accounting:** Instead of booking live crash payouts, [BEA measures property and casualty insurance GDP](https://www.bea.gov/help/faq/199) using direct premiums earned plus expected investment income on reserves, minus historically smoothed "normal" losses and dividends paid to policyholders. Consumers feel auto insurance rates shifting in monthly CPI well before insurance GDP moves.
+
+**Different baskets and calendars:** Core PCE (+3.4% YoY) is running 0.5 percentage points above core CPI (+2.9% YoY). Historically, from 2000 through 2024, headline CPI averaged 0.39 percentage points above headline PCE ([Cleveland Fed](https://www.clevelandfed.org/collections/infographics/2024/infogr-20241205-cpi-versus-pce-price-index)). Today's core inversion has nothing to do with gasoline, since both core gauges strip out food and energy. It reflects basket weights: healthcare, financial services, and tech carry more weight in core PCE, while cooling shelter carries roughly twice the weight in core CPI. Calendar windows compound the blur: Q3 2026 real GDP grew 4.3% annualized in the third estimate (up from 3.4% in the advance release, alongside 4.6% real GDI and 5.5% private domestic sales), whereas November payrolls came in essentially flat at -6,000 (with September and October revised down 78,000 combined) and October income got a one-time bump from $90 Medicare rebates to 20.8 million beneficiaries. With BEVs still just 3.29% of Q3 repairable claims, national macro releases cannot isolate the EV crash effect from noise like that.
 
 ## The takeaway
 
