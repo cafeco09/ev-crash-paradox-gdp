@@ -12,6 +12,7 @@ Analysis and structured source datasets examining the EV crash paradox: fewer cr
 | Discounted lifetime cost per fatality (economic vs. societal) | **$1.6M vs. $11.3M** (7×) | NHTSA 2019 (Revised) |
 | Paired same-driver Tesla crash rate vs. gas | **4.84 vs. 5.99** per M mi (−19%) | CMT.AI (Dec 2026) |
 | US repairable collision claim severity gap (Q3 2026) | **$5,810 BEV vs. $4,771 ICE** (+$1,039) | Mitchell (Dec 2026) |
+| US Q3 2026 repairable severity by BEV brand group | **$5,483 Tesla-only**, **$5,810 all BEVs**, **$6,255 non-Tesla BEVs** vs. **$4,771 ICE** | Mitchell (Dec 2026) |
 | Auto insurance CPI monthly jump (Nov 2026, SA) | **+0.8% MoM** | BLS (Dec 2026) |
 
 ## Repository Structure
@@ -29,6 +30,6 @@ Analysis and structured source datasets examining the EV crash paradox: fewer cr
 2. **CMT.AI telematics limits:** Excludes the riskiest 5% of drivers; crashes are inferred by CMT's detection model rather than police or insurer claims; no peer review; driver-assist usage on trips is unobserved; EV+gas pair count inside the 78,108 multi-vehicle driver pool is undisclosed.
 3. **Mitchell total-loss truncation:** Repairable claim averages exclude totaled vehicles, which leave that average and shift into replacement-vehicle spending. In Q3 2026, Mitchell reports BEVs were totaled in 11.41% of claims versus 22.52% for ICE vehicles ([Autobody News, Dec 3, 2026](https://www.autobodynews.com/news/mild-hybrid-total-loss-values-and-claim-share-hit-records)), so ICE vehicles exit the repairable average as total losses at nearly double the BEV rate.
 4. **Tesla-only paired result:** The same-driver crash reduction (4.84 vs. 5.99 per M mi, −19%, 95% CI −25% to −13%) is Tesla-specific, not all-EV; the premium gas control (−23%, 95% CI −43% to +4%) is not statistically significant.
-5. **Frequency × severity is illustrative:** 0.81 × 1.218 ≈ 0.99 (−1% per mile; exact 0.9864), with Tesla's 95% CI spanning 0.91–1.06 (−9% to +6%). It pairs Tesla-only paired frequency (CMT.AI) with all-BEV repairable-claim severity (Mitchell), so it is not a matched-cohort estimate.
+5. **Frequency × severity is illustrative:** 0.81 × 1.218 ≈ 0.99 (−1% per mile; exact 0.9864), with Tesla's 95% CI spanning 0.91–1.06 (−9% to +6%). It pairs Tesla-only paired frequency (CMT.AI) with all-BEV repairable-claim severity (Mitchell), so it is not a matched-cohort estimate. Matched to Tesla-only severity, 0.808 × 1.149 ≈ 0.93 (−7% per mile; exact 0.9286), with Tesla's 95% CI spanning 0.86–1.00 (−14% to 0%).
 6. **BEV share and insurance CPI:** BEVs were 3.29% of Q3 2026 repairable claims, part of why national aggregates can't isolate the paradox. The +0.8% MoM auto-insurance CPI jump is consistent with, not proof of, EV-driven repair pressure.
 7. **Macro timing & smoothing:** Q3 GDP covers July–September 2026, while CPI/PCE/payrolls reflect November 2026. BEA measures P&C insurance output using historically smoothed "normal" losses rather than live claim payouts.
