@@ -43,7 +43,7 @@ In Mitchell's Q3 2026 data ([The EV Report](https://theevreport.com/mitchell-ev-
 
 *Caveat—cohort mismatch:* **0.81** is the *Tesla-only* paired frequency (CMT.AI), while **1.218** (**$5,810 ÷ $4,771**) is *all-BEV* repairable-claim severity (Mitchell), which excludes totaled vehicles. Treat the product as an illustrative check, not a matched-cohort estimate.
 
-Even that figure cuts off the tail: Mitchell tracks *repairable* cars only, so when a badly damaged EV is totaled, it drops out of the average and shows up later as a replacement-car purchase. BEVs were just **3.29%** of Q3 repairable claims—and that small share is *part of why* national macro aggregates can't isolate the EV crash paradox, not only a matter of accounting.
+Even that figure cuts off the tail: Mitchell tracks *repairable* cars only, so when a badly damaged EV is totaled, it drops out of the average and shows up later as a replacement-car purchase. In Q3 2026, [Mitchell reports](https://www.autobodynews.com/news/mild-hybrid-total-loss-values-and-claim-share-hit-records) BEVs were totaled in 11.41% of claims versus 22.52% for ICE vehicles, so an even larger share of ICE claims exit the repairable average as total losses. BEVs were just **3.29%** of Q3 repairable claims—and that small share is *part of why* national macro aggregates can't isolate the EV crash paradox, not only a matter of accounting.
 
 ## 4. Why macro reports blur fast changes
 

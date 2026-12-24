@@ -12,6 +12,7 @@
    - Q2 2026 (Mitchell press release): https://www.mitchell.com/insights/news-release/auto-physical-damage/claims-severity-gap-between-repairable-bevs-and-ice
    - Q2 2026 (Mitchell article): https://www.mitchell.com/insights/article/auto-physical-damage/plugged-in-ev-collision-insights-q2-2026
    - Q3 2026 (The EV Report, Dec 4, 2026): https://theevreport.com/mitchell-ev-collision-claims-q3-2026
+   - Q3 2026 total-loss frequency, BEV 11.41% vs. ICE 22.52% (Autobody News, Dec 3, 2026): https://www.autobodynews.com/news/mild-hybrid-total-loss-values-and-claim-share-hit-records
 4. **U.S. Bureau of Economic Analysis (BEA)**
    - Q3 2026 GDP Third Estimate (Dec 2026): https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd
    - Personal Income and Outlays, Nov 2026 (Dec 2026): https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
