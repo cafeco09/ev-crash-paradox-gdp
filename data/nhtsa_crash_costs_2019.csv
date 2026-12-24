@@ -1,0 +1,9 @@
+category,amount_usd_billions,share_of_economic_pct,gdp_treatment,notes
+Property damage,115,33.8,"Enters GDP positively as repair/replacement spending","Part of NHTSA 2019 revised $340B economic total"
+Lost market & household productivity,106,31.2,"Market losses drag output; household share uncounted","Includes workplace and household productivity loss"
+Legal emergency admin & other,52,15.3,"Mostly defensive market spending","Residual of $340B total after named categories"
+Congestion delay & emissions,36,10.6,"Largely unpriced in GDP","Delay, excess fuel, greenhouse gases, criteria pollutants"
+Medical expenses,31,9.1,"Enters GDP positively as healthcare spending","Acute and long-term crash-related medical care"
+Total economic cost,340,100.0,"1.6% of 2019 real US GDP ($21.4T)","$1,035 per person; taxpayers bear $30B ($230/household)"
+Implied quality-of-life harm,1030,,"Completely invisible to GDP","Derived: $1,370B societal minus $340B economic"
+Total societal harm,1370,,"~4.0x economic cost; NHTSA press release rounds to nearly $1.4T","Per fatality: $1.6M economic vs $11.3M societal (~7x)"

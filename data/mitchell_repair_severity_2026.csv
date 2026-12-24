@@ -1,0 +1,4 @@
+quarter,bev_avg_repairable_usd,ice_avg_repairable_usd,gap_usd,phev_avg_usd,mhev_avg_usd,bev_claim_share_pct,oem_parts_share_bev_pct,oem_parts_share_ice_pct,notes
+Q1 2026,6042,4902,1140,,,,,,Source: Autobody News / Mitchell
+Q2 2026,5684,4955,729,5022,5033,3.32,84.74,61.44,"Record low BEV-ICE repairable gap"
+Q3 2026,5810,4771,1039,5325,4972,3.29,,,"Total-loss value YoY: MHEV +13%, ICE +4%, BEV +3%, PHEV +1%; MHEV share 6.22% (record)"
